@@ -153,7 +153,7 @@ function SessionCard({ session }: { session: PatientSession }) {
   const timeStr = useTimeAgo(session.lastActivityAt);
 
   return (
-    <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
+    <div data-testid="session-card" data-session-id={session.id} className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
       <div className="flex items-start justify-between mb-4">
         <div>
           <h3 className="font-semibold text-gray-900 text-lg">{name}</h3>
